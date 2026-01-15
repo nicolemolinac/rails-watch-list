@@ -1,0 +1,31 @@
+<!-- Main Hero Banner -->
+<div class="main-hero position-relative mb-5">
+  <%= image_tag "banner_main.jpg", class: "w-100 h-100", style: "object-fit: cover; max-height: 500px;" %>
+  <h1 class="hero-text position-absolute text-light fw-bold">Save Any Kind of Movies</h1>
+</div>
+
+<div class="container">
+  <div class="row g-4">
+    <% @lists.each do |list| %>
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card shadow-sm border-0 bg-dark text-light">
+          <% banner = case list.name.downcase
+                      when "drama" then "banner_drama.jpg"
+                      when "horror" then "banner_horror.jpg"
+                      when "classic" then "banner_classic.jpg"
+                      when "comedy" then "banner_comedy.jpg"
+                      else "placeholder.jpg"
+                      end %>
+          <%= link_to list_path(list) do %>
+            <%= image_tag banner, class: "card-img-top banner-card", alt: list.name %>
+          <% end %>
+          <div class="card-body text-center">
+            <h3 class="card-title fw-bold">
+              <%= link_to list.name, list_path(list), class: "text-decoration-none text-light" %>
+            </h3>
+          </div>
+        </div>
+      </div>
+    <% end %>
+  </div>
+</div>

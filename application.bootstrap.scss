@@ -1,0 +1,45 @@
+body {
+  background-color: #141414;
+  color: #fff;
+}
+
+.card {
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.7);
+    z-index: 2;
+  }
+
+  img {
+    border-radius: 5px;
+    object-fit: cover;
+  }
+}
+
+.btn-primary {
+  background-color: #e50914;
+  border-color: #e50914;
+  &:hover {
+    background-color: #f6121d;
+    border-color: #f6121d;
+  }
+}
+
+.btn-danger {
+  background-color: #db1a2f;
+  border-color: #db1a2f;
+  &:hover {
+    background-color: #ff1f3c;
+    border-color: #ff1f3c;
+  }
+}
+
+.alert-secondary {
+  background-color: #2a2a2a;
+  color: #ddd;
+  border: none;
+}

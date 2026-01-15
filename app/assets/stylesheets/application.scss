@@ -1,0 +1,19 @@
+/* Banner */
+.main-banner h1, .list-banner h1 {
+  font-family: 'Helvetica Neue', sans-serif;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+/* Cards */
+.card-title {
+  font-size: 1.2rem;
+}
+
+.card-text {
+  font-size: 0.9rem;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  transition: all 0.3s ease-in-out;
+}

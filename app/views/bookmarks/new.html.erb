@@ -1,0 +1,9 @@
+<h1 class="mb-4">Add <%= @movie.title %> to a List</h1>
+
+<%= simple_form_for [@list, @bookmark] do |f| %>
+  <%= f.input :movie_id, as: :hidden, input_html: { value: @movie.id } %>
+  <%= f.input :comment, placeholder: "Add a comment (min 6 chars)" %>
+  <%= f.submit "Add to List", class: "btn btn-primary mt-2" %>
+<% end %>
+
+<%= link_to "Back to List", list_path(@list), class: "btn btn-secondary mt-3" %>
